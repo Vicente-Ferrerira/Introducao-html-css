@@ -1,0 +1,31 @@
+.meu-card{
+        color: white;
+        width: 220px;
+        height: 45px;
+        border-radius: 8px;
+        background-color: #9b59b6;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        overflow: hidden;
+        text-align: center;
+      }
+      .cabecalho{
+        background-color: #9b59b6;
+        
+      }
+      .conteudo{
+       padding: 15px;
+       width: 220;
+       height: 45;
+      }
+      .titulo{
+         color: #333;
+         margin-bottom: 8px;
+      }  
+      .desc{
+        color: #666;
+        margin-bottom: 12px;
+        
+      }
+      .preco{
+        color: #ff321c
+      }
